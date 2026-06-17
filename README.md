@@ -34,3 +34,4 @@ streamlit run app.py
 
 ## screenshot
 :https://github.com/palpari181-boop/Movie_Recommedation_System/blob/90607864f228a92d341503ebc4629cb7655d71ab/screenshots/dashboard.png
+https://github.com/palpari181-boop/Movie_Recommedation_System/blob/127c927be5d1a7a8339ccaeca48f942c4647b565/screenshots/get%20recommendation.png
