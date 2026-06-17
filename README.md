@@ -1,12 +1,37 @@
-## Key Features
+# 🎬 AI Movie Recommendation System
 
-* Recommends movies based on genre similarity.
-* Uses Content-Based Filtering and Cosine Similarity.
-* Provides an interactive and responsive user interface.
-* Displays movie recommendations instantly.
-* Built with Python, Pandas, Scikit-Learn, and Streamlit.
-* Supports over 4800 movies from the TMDB dataset.
-* Modern dashboard layout with dark theme design.
-* Easy-to-use movie selection and recommendation workflow.
+## Overview
 
-## screenshots:
+This project recommends similar movies using Content-Based Filtering and Cosine Similarity. Users can select a movie and receive top movie recommendations based on genre similarity.
+
+## Features
+
+* Interactive Movie Selection
+* AI-Powered Recommendations
+* Content-Based Filtering
+* Cosine Similarity Algorithm
+* Dark Theme UI
+* Streamlit Dashboard
+* TMDB 5000 Movies Dataset
+
+## Technologies Used
+
+* Python
+* Pandas
+* Scikit-Learn
+* Streamlit
+
+## Dataset
+
+TMDB 5000 Movies Dataset
+
+## How to Run
+
+```bash
+pip install -r requirements.txt
+streamlit run app.py
+```
+
+## Author
+
+Pari Pal
