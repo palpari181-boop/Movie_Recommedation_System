@@ -32,6 +32,5 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-## Author
-
-Pari Pal
+## screenshot
+:https://github.com/palpari181-boop/Movie_Recommedation_System/blob/90607864f228a92d341503ebc4629cb7655d71ab/screenshots/dashboard.png
